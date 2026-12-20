@@ -1,0 +1,27 @@
+﻿# Private data
+input/
+output/
+backup/
+temporary/
+logs/
+reports/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local editor settings
+.vscode/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# OS files
+.DS_Store
+Thumbs.db
+
+scripts_backup/
