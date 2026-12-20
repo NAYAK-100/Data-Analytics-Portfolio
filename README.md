@@ -1,64 +1,167 @@
 ﻿# Data Analytics Portfolio
 
-Welcome to my Data Analytics Portfolio.
+A practical collection of data analytics learning notes, examples and projects.
 
-This repository documents my practical learning and project work in data analytics, business analytics, and automation.
+## Learning Notes
 
-## Featured Project
+The following Markdown chapters are available to read directly on GitHub.
 
-### Analytics Automation System
+### Business_Analytics
 
-A Python-based project designed to automate parts of the PDF-to-Markdown learning-note workflow.
+- [chapter-10-binomial-distribution](Learning-Notes/Business_Analytics/business%20analysis/Section%20-%20section-10-probability-statistics-for-data-analytics/chapter-10-binomial-distribution.md)
+- [chapter-11-normal-distribution](Learning-Notes/Business_Analytics/business%20analysis/Section%20-%20section-10-probability-statistics-for-data-analytics/chapter-11-normal-distribution.md)
+- [chapter-12-central-limit-theorem](Learning-Notes/Business_Analytics/business%20analysis/Section%20-%20section-10-probability-statistics-for-data-analytics/chapter-12-central-limit-theorem.md)
+- [chapter-13-introduction-to-statistics-for-data-analysts](Learning-Notes/Business_Analytics/business%20analysis/Section%20-%20section-10-probability-statistics-for-data-analytics/chapter-13-introduction-to-statistics-for-data-analysts.md)
+- [chapter-14-averages-that-actually-matter](Learning-Notes/Business_Analytics/business%20analysis/Section%20-%20section-10-probability-statistics-for-data-analytics/chapter-14-averages-that-actually-matter.md)
+- [chapter-15-variance-and-standard-deviation](Learning-Notes/Business_Analytics/business%20analysis/Section%20-%20section-10-probability-statistics-for-data-analytics/chapter-15-variance-and-standard-deviation.md)
+- [chapter-1-introduction-to-probability](Learning-Notes/Business_Analytics/business%20analysis/Section%20-%20section-10-probability-statistics-for-data-analytics/chapter-1-introduction-to-probability.md)
+- [chapter-2-types-of-experiments-in-probability](Learning-Notes/Business_Analytics/business%20analysis/Section%20-%20section-10-probability-statistics-for-data-analytics/chapter-2-types-of-experiments-in-probability.md)
+- [chapter-3-probability-practice-set-1](Learning-Notes/Business_Analytics/business%20analysis/Section%20-%20section-10-probability-statistics-for-data-analytics/chapter-3-probability-practice-set-1.md)
+- [chapter-4-basic-rules-of-probability](Learning-Notes/Business_Analytics/business%20analysis/Section%20-%20section-10-probability-statistics-for-data-analytics/chapter-4-basic-rules-of-probability.md)
+- [chapter-5-practice-questions-on-probability](Learning-Notes/Business_Analytics/business%20analysis/Section%20-%20section-10-probability-statistics-for-data-analytics/chapter-5-practice-questions-on-probability.md)
+- [chapter-6-conditional-probability](Learning-Notes/Business_Analytics/business%20analysis/Section%20-%20section-10-probability-statistics-for-data-analytics/chapter-6-conditional-probability.md)
+- [chapter-7-bayes-theorem](Learning-Notes/Business_Analytics/business%20analysis/Section%20-%20section-10-probability-statistics-for-data-analytics/chapter-7-bayes-theorem.md)
+- [chapter-8-introduction-to-probability-distributions](Learning-Notes/Business_Analytics/business%20analysis/Section%20-%20section-10-probability-statistics-for-data-analytics/chapter-8-introduction-to-probability-distributions.md)
+- [chapter-9-uniform-distribution](Learning-Notes/Business_Analytics/business%20analysis/Section%20-%20section-10-probability-statistics-for-data-analytics/chapter-9-uniform-distribution.md)
 
-**Project capabilities:**
-- PDF text extraction
-- Text processing and cleanup
-- Chapter detection
-- Markdown generation
-- Basic output quality checks
-- Automated tests
+### Excel
 
-[Explore the Analytics Automation System](./Analytics-Automation-System/README.md)
+- [chapter-10-advanced-sorting-in-excel](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-10-advanced-sorting-in-excel.md)
+- [chapter-11-subtotals-in-excel](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-11-subtotals-in-excel.md)
+- [chapter-12-dsum-list-function-in-excel](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-12-dsum-list-function-in-excel.md)
+- [chapter-13-example-1-simple-or-condition](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-13-example-1-simple-or-condition.md)
+- [chapter-14-example-and-condition](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-14-example-and-condition.md)
+- [chapter-15-daverage-dcount-dmax-and-dmin-functions-in-excel](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-15-daverage-dcount-dmax-and-dmin-functions-in-excel.md)
+- [chapter-16-the-subtotal-function-in-excel](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-16-the-subtotal-function-in-excel.md)
+- [chapter-17-data-validation-in-excel](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-17-data-validation-in-excel.md)
+- [chapter-18-input-message-and-error-alert-in-excel-data-validation](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-18-input-message-and-error-alert-in-excel-data-validation.md)
+- [chapter-19-creating-dynamic-formulas-using-data-validation-in-excel](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-19-creating-dynamic-formulas-using-data-validation-in-excel.md)
+- [chapter-20-importing-data-from-text-files-in-excel](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-20-importing-data-from-text-files-in-excel.md)
+- [chapter-21-microsoft-excel-export-file-formats](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-21-microsoft-excel-export-file-formats.md)
+- [chapter-22-pivot-tables-in-excel](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-22-pivot-tables-in-excel.md)
+- [chapter-23-working-with-columns-and-filters-in-pivot-tables](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-23-working-with-columns-and-filters-in-pivot-tables.md)
+- [chapter-24-working-with-dates-in-pivot-table](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-24-working-with-dates-in-pivot-table.md)
+- [chapter-25-formatting-pivot-table-data](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-25-formatting-pivot-table-data.md)
+- [chapter-26-modifying-pivot-table-calculations](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-26-modifying-pivot-table-calculations.md)
+- [chapter-2-vlookup-in-excel](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-2-vlookup-in-excel.md)
+- [chapter-3-hlookup-in-excel](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-3-hlookup-in-excel.md)
+- [chapter-4-xlookup-in-excel](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-4-xlookup-in-excel.md)
+- [chapter-5-text-to-columns-in-excel](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-5-text-to-columns-in-excel.md)
+- [chapter-6-removing-duplicates-in-excel](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-6-removing-duplicates-in-excel.md)
+- [chapter-7-notes-and-comments-in-excel](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-7-notes-and-comments-in-excel.md)
+- [chapter-8-freezing-panes-in-excel](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-8-freezing-panes-in-excel.md)
+- [chapter-9-find-and-replace-in-excel](Learning-Notes/Excel/Advanced_Excel/advanced%20excel/Section%20-%20general/chapter-9-find-and-replace-in-excel.md)
+- [chapter-10-order-of-operations-in-excel](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-10-order-of-operations-in-excel.md)
+- [chapter-11-functions-in-excel](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-11-functions-in-excel.md)
+- [chapter-12-commonly-used-excel-functions](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-12-commonly-used-excel-functions.md)
+- [chapter-13-mini-project-build-an-expense-tracker](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-13-mini-project-build-an-expense-tracker.md)
+- [chapter-14-modifying-an-excel-sheet](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-14-modifying-an-excel-sheet.md)
+- [chapter-15-formatting-data-in-an-excel-sheet](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-15-formatting-data-in-an-excel-sheet.md)
+- [chapter-16-conditional-formatting-in-excel](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-16-conditional-formatting-in-excel.md)
+- [chapter-17-sorting-and-filtering-data-in-excel](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-17-sorting-and-filtering-data-in-excel.md)
+- [chapter-18-generating-random-numbers-in-excel](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-18-generating-random-numbers-in-excel.md)
+- [chapter-19-images-and-shapes-in-excel](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-19-images-and-shapes-in-excel.md)
+- [chapter-1-introduction-to-excel-for-data-analytics](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-1-introduction-to-excel-for-data-analytics.md)
+- [chapter-20-charts-in-excel](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-20-charts-in-excel.md)
+- [chapter-21-printing-an-excel-document](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-21-printing-an-excel-document.md)
+- [chapter-22-templates-in-excel](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-22-templates-in-excel.md)
+- [chapter-23-referencing-data-across-worksheets-in-excel](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-23-referencing-data-across-worksheets-in-excel.md)
+- [chapter-2-excel-visual-walkthrough](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-2-excel-visual-walkthrough.md)
+- [chapter-3-workbooks-and-sheets](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-3-workbooks-and-sheets.md)
+- [chapter-4-saving-and-opening-workbooks](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-4-saving-and-opening-workbooks.md)
+- [chapter-5-adding-data-with-headers-in-excel](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-5-adding-data-with-headers-in-excel.md)
+- [chapter-6-alignment-colors-and-fonts-in-excel](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-6-alignment-colors-and-fonts-in-excel.md)
+- [chapter-7-understanding-excel-cell-formats](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-7-understanding-excel-cell-formats.md)
+- [chapter-8-performing-calculations-in-excel](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-8-performing-calculations-in-excel.md)
+- [chapter-9-relative-and-absolute-references-in-excel](Learning-Notes/Excel/Basic_Excel/basic%20excel/Section%20-%20section-2-basic-excel-for-data-analytics/chapter-9-relative-and-absolute-references-in-excel.md)
 
-[View project source code](./Analytics-Automation-System/)
+### MySQL
 
-## Repository Structure
+- [chapter-10-altering-and-dropping-tables](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-10-altering-and-dropping-tables.md)
+- [chapter-11-transactions-in-mysql](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-11-transactions-in-mysql.md)
+- [chapter-12-constraints-in-mysql](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-12-constraints-in-mysql.md)
+- [chapter-13-primary-key-auto-increment-in-mysql](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-13-primary-key-auto-increment-in-mysql.md)
+- [chapter-14-order-by-and-limit-in-mysql](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-14-order-by-and-limit-in-mysql.md)
+- [chapter-15-functions-in-mysql](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-15-functions-in-mysql.md)
+- [chapter-16-logical-operators-in-mysql](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-16-logical-operators-in-mysql.md)
+- [chapter-17-foreign-keys-in-mysql](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-17-foreign-keys-in-mysql.md)
+- [chapter-18-on-delete-in-mysql](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-18-on-delete-in-mysql.md)
+- [chapter-19-joins-in-sql](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-19-joins-in-sql.md)
+- [chapter-20-indexes-in-mysql](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-20-indexes-in-mysql.md)
+- [chapter-21-views-in-sql](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-21-views-in-sql.md)
+- [chapter-22-subqueries-in-sql](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-22-subqueries-in-sql.md)
+- [chapter-23-group-by-in-sql](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-23-group-by-in-sql.md)
+- [chapter-24-union-in-sql](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-24-union-in-sql.md)
+- [chapter-25-rollup-in-sql](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-25-rollup-in-sql.md)
+- [chapter-26-stored-procedures-in-mysql](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-26-stored-procedures-in-mysql.md)
+- [chapter-27-triggers-in-mysql](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-27-triggers-in-mysql.md)
+- [chapter-4-writing-our-first-sql-query](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-4-writing-our-first-sql-query.md)
+- [chapter-5-mysql-starter-script](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-5-mysql-starter-script.md)
+- [chapter-6-datatypes-creating-a-table-in-mysql](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-6-datatypes-creating-a-table-in-mysql.md)
+- [chapter-7-inserting-rows-in-a-table](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-7-inserting-rows-in-a-table.md)
+- [chapter-8-selecting-data-from-the-orders-table](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-8-selecting-data-from-the-orders-table.md)
+- [chapter-9-updating-deleting-data-in-a-table](Learning-Notes/MySQL/my%20sql/Section%20-%20general/chapter-9-updating-deleting-data-in-a-table.md)
 
-```text
-Data-Analytics-Portfolio/
-│
-├── README.md
-│
-└── Analytics-Automation-System/
-    ├── README.md
-    ├── requirements.txt
-    ├── scripts/
-    └── tests/
-```
+### Power_BI
 
-## Learning Areas
+- [chapter-10-line-charts-and-area-charts-in-power-bi](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-10-line-charts-and-area-charts-in-power-bi.md)
+- [chapter-11-creating-a-card-visual-in-power-bi](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-11-creating-a-card-visual-in-power-bi.md)
+- [chapter-12-viewing-column-quality-distribution-and-profiles-in-power-bi](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-12-viewing-column-quality-distribution-and-profiles-in-power-bi.md)
+- [chapter-13-why-not-to-use-pie-charts-and-donut-charts-in-power-bi](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-13-why-not-to-use-pie-charts-and-donut-charts-in-power-bi.md)
+- [chapter-14-creating-pie-charts-and-donut-charts-in-power-bi](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-14-creating-pie-charts-and-donut-charts-in-power-bi.md)
+- [chapter-15-slicers-in-power-bi](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-15-slicers-in-power-bi.md)
+- [chapter-16-filters-in-power-bi](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-16-filters-in-power-bi.md)
+- [chapter-17-tables-in-power-bi](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-17-tables-in-power-bi.md)
+- [chapter-18-matrix-visual-in-power-bi](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-18-matrix-visual-in-power-bi.md)
+- [chapter-19-creating-relationships-in-power-bi](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-19-creating-relationships-in-power-bi.md)
+- [chapter-20-dax-basics-in-power-bi](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-20-dax-basics-in-power-bi.md)
+- [chapter-21-m-language-basics-in-power-bi](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-21-m-language-basics-in-power-bi.md)
+- [chapter-22-publishing-and-sharing-reports-in-power-bi](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-22-publishing-and-sharing-reports-in-power-bi.md)
+- [chapter-3-connecting-to-data-sources-in-power-bi](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-3-connecting-to-data-sources-in-power-bi.md)
+- [chapter-4-different-types-of-views-in-powerbi](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-4-different-types-of-views-in-powerbi.md)
+- [chapter-5-initial-settings-and-customization-in-power-bi-desktop](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-5-initial-settings-and-customization-in-power-bi-desktop.md)
+- [chapter-6-applying-data-transformation-in-power-bi](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-6-applying-data-transformation-in-power-bi.md)
+- [chapter-7-creating-shapes-in-power-bi](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-7-creating-shapes-in-power-bi.md)
+- [chapter-8-stacked-bar-chart](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-8-stacked-bar-chart.md)
+- [chapter-9-clustered-charts-and-100-clustered-charts-in-power-bi](Learning-Notes/Power_BI/power%20bi/Section%20-%20general/chapter-9-clustered-charts-and-100-clustered-charts-in-power-bi.md)
 
-My portfolio is being developed around these areas:
+### Python
 
-- SQL and database querying
-- Excel and spreadsheet analysis
-- Python and data analysis
-- Power BI and data visualization
-- Business analytics
+- [chapter-10-matplotlib-for-data-analysts](Learning-Notes/Python/Advanced_Python/advanced%20python/Section%20-%20section-5-advanced-python/chapter-10-matplotlib-for-data-analysts.md)
+- [chapter-11-saving-plots](Learning-Notes/Python/Advanced_Python/advanced%20python/Section%20-%20section-5-advanced-python/chapter-11-saving-plots.md)
+- [chapter-12-data-visualization-with-seaborn](Learning-Notes/Python/Advanced_Python/advanced%20python/Section%20-%20section-5-advanced-python/chapter-12-data-visualization-with-seaborn.md)
+- [chapter-1-iterables-and-how-python-loops-over-data](Learning-Notes/Python/Advanced_Python/advanced%20python/Section%20-%20section-5-advanced-python/chapter-1-iterables-and-how-python-loops-over-data.md)
+- [chapter-2-list-comprehensions-in-python](Learning-Notes/Python/Advanced_Python/advanced%20python/Section%20-%20section-5-advanced-python/chapter-2-list-comprehensions-in-python.md)
+- [chapter-3-generators-in-python](Learning-Notes/Python/Advanced_Python/advanced%20python/Section%20-%20section-5-advanced-python/chapter-3-generators-in-python.md)
+- [chapter-4-mutability-copies-and-common-data-bugs-in-python](Learning-Notes/Python/Advanced_Python/advanced%20python/Section%20-%20section-5-advanced-python/chapter-4-mutability-copies-and-common-data-bugs-in-python.md)
+- [chapter-5-numpy-basics-and-why-numpy-exists](Learning-Notes/Python/Advanced_Python/advanced%20python/Section%20-%20section-5-advanced-python/chapter-5-numpy-basics-and-why-numpy-exists.md)
+- [chapter-6-pandas-basics](Learning-Notes/Python/Advanced_Python/advanced%20python/Section%20-%20section-5-advanced-python/chapter-6-pandas-basics.md)
+- [chapter-7-selecting-filtering-and-data-cleaning-with-pandas](Learning-Notes/Python/Advanced_Python/advanced%20python/Section%20-%20section-5-advanced-python/chapter-7-selecting-filtering-and-data-cleaning-with-pandas.md)
+- [chapter-8-reading-csv-and-excel-files-with-pandas](Learning-Notes/Python/Advanced_Python/advanced%20python/Section%20-%20section-5-advanced-python/chapter-8-reading-csv-and-excel-files-with-pandas.md)
+- [chapter-9-writing-data-to-csv-and-excel-with-pandas](Learning-Notes/Python/Advanced_Python/advanced%20python/Section%20-%20section-5-advanced-python/chapter-9-writing-data-to-csv-and-excel-with-pandas.md)
+- [chapter-10-lists-in-python](Learning-Notes/Python/Basic_Python/basic%20python/Section%20-%20general/chapter-10-lists-in-python.md)
+- [chapter-11-tuples-in-python](Learning-Notes/Python/Basic_Python/basic%20python/Section%20-%20general/chapter-11-tuples-in-python.md)
+- [chapter-12-sets-in-python](Learning-Notes/Python/Basic_Python/basic%20python/Section%20-%20general/chapter-12-sets-in-python.md)
+- [chapter-13-dictionaries-in-python](Learning-Notes/Python/Basic_Python/basic%20python/Section%20-%20general/chapter-13-dictionaries-in-python.md)
+- [chapter-14-conditional-statements-in-python](Learning-Notes/Python/Basic_Python/basic%20python/Section%20-%20general/chapter-14-conditional-statements-in-python.md)
+- [chapter-15-loops-in-python](Learning-Notes/Python/Basic_Python/basic%20python/Section%20-%20general/chapter-15-loops-in-python.md)
+- [chapter-16-functions-in-python](Learning-Notes/Python/Basic_Python/basic%20python/Section%20-%20general/chapter-16-functions-in-python.md)
+- [chapter-17-local-and-global-variables-in-python](Learning-Notes/Python/Basic_Python/basic%20python/Section%20-%20general/chapter-17-local-and-global-variables-in-python.md)
+- [chapter-18-file-handling-in-python](Learning-Notes/Python/Basic_Python/basic%20python/Section%20-%20general/chapter-18-file-handling-in-python.md)
+- [chapter-19-error-handling-in-python](Learning-Notes/Python/Basic_Python/basic%20python/Section%20-%20general/chapter-19-error-handling-in-python.md)
+- [chapter-3-installing-python-packages-using-pip](Learning-Notes/Python/Basic_Python/basic%20python/Section%20-%20general/chapter-3-installing-python-packages-using-pip.md)
+- [chapter-4-built-in-vs-external-packages-in-python](Learning-Notes/Python/Basic_Python/basic%20python/Section%20-%20general/chapter-4-built-in-vs-external-packages-in-python.md)
+- [chapter-5-variables-and-data-types-in-python](Learning-Notes/Python/Basic_Python/basic%20python/Section%20-%20general/chapter-5-variables-and-data-types-in-python.md)
+- [chapter-6-comments-and-type-conversion-in-python](Learning-Notes/Python/Basic_Python/basic%20python/Section%20-%20general/chapter-6-comments-and-type-conversion-in-python.md)
+- [chapter-7-taking-user-input-in-python](Learning-Notes/Python/Basic_Python/basic%20python/Section%20-%20general/chapter-7-taking-user-input-in-python.md)
+- [chapter-8-operators-in-python](Learning-Notes/Python/Basic_Python/basic%20python/Section%20-%20general/chapter-8-operators-in-python.md)
+- [chapter-9-strings-and-string-methods-in-python](Learning-Notes/Python/Basic_Python/basic%20python/Section%20-%20general/chapter-9-strings-and-string-methods-in-python.md)
 
-Learning notes and practical projects will be added as they are ready for publication.
+## Automation Project
 
-## Tools and Technologies
+[Analytics Automation System](Analytics-Automation-System/README.md)
 
-- Python
-- SQL
-- Git and GitHub
-- Markdown
+## About
 
-## Portfolio Goal
-
-The goal of this repository is to demonstrate practical analytical skills through documented learning, reproducible projects, and automation workflows.
-
----
-
-Thank you for visiting my portfolio.
+This portfolio contains learning documentation and practical work.
+The notes are provided for educational and demonstration purposes.
